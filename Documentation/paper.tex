@@ -1,0 +1,107 @@
+\documentclass[12pt,a4paper]{article}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{indentfirst}
+
+% Page settings
+\geometry{
+    margin=1in
+}
+
+\onehalfspacing
+
+\begin{document}
+
+% TITLE PAGE
+\begin{titlepage}
+    \centering
+
+    \IfFileExists{images/up-logo.png}{%
+        \includegraphics[width=0.18\textwidth]{images/up-logo.png}%
+    }{%
+        \vspace{2cm}%
+    }
+
+    \vspace{0.5cm}
+
+    {\large University of the Philippines - Mindanao\par}
+    College of Science and Mathematics\par
+    Department of Mathematics, Physics, and Computer Science
+
+    \vspace{2cm}
+
+    {\LARGE\bfseries Your Program Name\par}
+
+    \vspace{1.5cm}
+
+    First Name M.I. Last Name\\
+    First Name M.I. Last Name\\
+    First Name M.I. Last Name
+
+    \vfill
+
+    Submitted on: dd Month YYYY
+
+    \vspace{1cm}
+
+    In fulfillment of the course\\
+    CMSC 18 - S.Y. 2026--2027\\
+    with Inst. Zazheska D. Lorenzo
+
+\end{titlepage}
+
+% INTRODUCTION
+\section{Introduction}
+
+\subsection{Background}
+
+Write your project background here.
+
+\subsection{Objectives}
+
+Write your project objectives here.
+
+\subsection{Significance}
+
+Write the significance of your program here.
+
+% LITERATURE REVIEW
+\section{Literature Review}
+
+Discuss at least two published materials
+related to your project.
+
+% PROGRAM DEVELOPMENT
+\section{Program Development}
+
+\subsection{Algorithm Summary}
+
+Describe your program's algorithm.
+
+\subsection{User Input/Output}
+
+Explain how your program handles user
+input and output.
+
+\subsection{Program Pseudocode/s and Flowchart/s}
+
+Include your pseudocode and flowcharts here.
+
+\subsection{Others}
+
+Include additional information if necessary.
+
+% REFERENCES
+\section{References}
+
+\nocite{*}
+\bibliographystyle{apalike}
+\bibliography{references}
+
+\end{document}

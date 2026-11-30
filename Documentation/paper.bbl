@@ -1,0 +1,25 @@
+\begin{thebibliography}{}
+
+\bibitem[IEE, ]{IEEEexample:BSTcontrol}
+
+
+\bibitem[Espinoza et~al., 2012a]{espinoza2012inverse}
+Espinoza, M.~S., Goncalves, J., Leitao, P., Sanchez, J. L.~G., and Herreros, A.
+  (2012a).
+\newblock Inverse kinematics of a 10 dof modular hyper-redundant robot
+  resorting to exhaustive and error-optimization methods: A comparative study.
+\newblock In {\em Robotics Symposium and Latin American Robotics Symposium
+  (SBR-LARS), 2012 Brazilian}, pages 125--130. IEEE.
+
+\bibitem[Espinoza et~al., 2012b]{espinoza2012optimization}
+Espinoza, M.~S., Pereira, A.~I., and Gon{\c{c}}alves, J. (2012b).
+\newblock Optimization methods for hyper-redundant robots' inverse kinematics
+  in biomedical applications.
+\newblock In {\em AIP Conference Proceedings}, volume 1479, page 818.
+
+\bibitem[Tham, 2001]{kn:Tha01}
+Tham, M. (2001).
+\newblock Writing research theses or dissertations.
+\newblock University of Newcastle Upon Tyne.
+
+\end{thebibliography}
